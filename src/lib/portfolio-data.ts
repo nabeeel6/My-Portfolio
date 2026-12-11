@@ -1,5 +1,5 @@
 import resume from "@/assets/NABEEL_K_CV..pdf";
-import profileImage from "@/assets/morebluredlevelxnabeelpic.png";
+import profileImage from "@/assets/Levelx-Smile.png";
 
 export const profile = {
   name: "Muhammed Nabeel K",
@@ -57,6 +57,20 @@ export const skillGroups = [
     category: "Deployment",
     icon: "Rocket",
     items: ["Vercel", "GitHub workflows"],
+  },
+  {
+    category: "Automation & AI",
+    icon: "Wrench",
+    items: ["n8n",
+    "Workflow Automation",
+    "API Integration",
+    "Gemini API",
+    "OpenAI API",
+    "Google Cloud",
+    "Google Workspace",
+    "SerpAPI",
+    "WhatsApp Cloud API",
+  "Murf AI API"],
   },
 ] as const;
 
@@ -168,6 +182,35 @@ export const projects: Project[] = [
     repo: "https://github.com/nabeeel6/E-COMMERCE-REACT-REDUX",
     category: "Frontend",
   },
+  {
+  title: "LinkedIn Auto-Posting Automation",
+  kicker: "AI & Workflow Automation",
+  desc: "An automated LinkedIn content publishing workflow built using n8n, integrating AI and LinkedIn to streamline content creation and publishing.",
+  tags: ["n8n", "AI Integration", "LinkedIn API", "Workflow Automation"],
+  features: [
+    "Automated content generation and publishing workflow",
+    "AI integration for content creation",
+    "Automated LinkedIn posting"
+  ],
+  challenge: "",
+  repo: "",
+  demo: "https://lnkd.in/p/g6fw9UFs",
+  category: "Full-Stack",
+},
+{
+  title: "Tech Updates Email Automation",
+  kicker: "n8n · Workflow Automation",
+  desc: "An automated workflow that collects technology-related updates and delivers them through My Gmail.",
+  tags: ["n8n", "Gmail", "RSS Feeds", "AI Integration"],
+  features: [
+    "Automated collection of technology updates",
+    "Workflow-based processing using n8n",
+    "Automated delivery of updates through Gmail"
+  ],
+  challenge: "",
+  repo: "",
+  category: "Full-Stack",
+},
 ];
 
 export const experience = [
@@ -199,6 +242,7 @@ export const experience = [
       "Learning full-stack web development using technologies.",
     ],
   },
+  
 ];
 
 export const education = [
@@ -235,6 +279,20 @@ export const certifications = [
     name: "AI BOOTCAMP COMPLETION CERTIFICATE-MADE A SIMPLE AI CHATBOT ",
     issuer: "Upcode Software Labs, Kannur",
     initials: "🤖",
+  },
+  {
+   name:"Build Your Own Static Website",
+
+   issuer:"NxtWave – CCBP 4.0 Academy",
+   
+   initials:"🌐",
+  },
+  {
+   name:"Build Your Own Responsive Website",
+
+   issuer:"NxtWave – CCBP 4.0 Academy",
+   
+   initials:"📱",
   },
 ];
 
