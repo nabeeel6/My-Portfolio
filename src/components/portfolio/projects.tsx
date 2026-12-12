@@ -9,6 +9,8 @@ import nextImg from "@/assets/nextjspp.png";
 import skillLinkImg from "@/assets/sss.jpg";
 import reduxImg from "@/assets/rrp.png";
 import jankoImg from "@/assets/Janko-ai-travel-guide-img.png"
+import linkedinpostimg from "@/assets/Automatedlinkedinpost_ss.png"
+import automatedemail from "@/assets/Automatedgmail_ss.png"
 
 const images: Record<string, string> = {
   "CRM — Live Team Project": crmImg,
@@ -17,6 +19,8 @@ const images: Record<string, string> = {
   "Skill-Link — Local Job Finding App": skillLinkImg,
   "E-Commerce Frontend — React + Redux": reduxImg,
   "Janko AI Travel Guide": jankoImg,
+  "LinkedIn Auto-Posting Automation":linkedinpostimg,
+  "Tech Updates Email Automation": automatedemail,
 };
 
 const filters = ["All", "Full-Stack", "Frontend", "Team"] as const;

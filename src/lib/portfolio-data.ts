@@ -103,7 +103,36 @@ export const projects: Project[] = [
     demo: "https://janko-ai-travel-guide.onrender.com",
     featured: true,
     category: "Full-Stack",
-  },{
+  },
+  {
+  title: "LinkedIn Auto-Posting Automation",
+  kicker: "AI & Workflow Automation",
+  desc: "An automated LinkedIn content publishing workflow built using n8n, integrating AI and LinkedIn to streamline content creation and publishing.",
+  tags: ["n8n", "AI Integration", "LinkedIn API", "Workflow Automation"],
+  features: [
+    "Automated content generation and publishing workflow",
+    "AI integration for content creation",
+    "Automated LinkedIn posting"
+  ],
+  challenge: "",
+  repo: "",
+  demo: "https://lnkd.in/p/g6fw9UFs",
+  category: "Full-Stack",
+},
+{
+  title: "Tech Updates Email Automation",
+  kicker: "n8n · Workflow Automation",
+  desc: "An automated workflow that collects technology-related updates and delivers them through My Gmail.",
+  tags: ["n8n", "Gmail", "RSS Feeds", "AI Integration"],
+  features: [
+    "Automated collection of technology updates",
+    "Workflow-based processing using n8n",
+    "Automated delivery of updates through Gmail"
+  ],
+  challenge: "",
+  repo: "",
+  category: "Full-Stack",
+},{
     title: "CRM — Live Team Project",
     kicker: "Feb 2026 – May 2026 · UPCODE",
     desc: "A real-time, team-based CRM built inside a working software lab, following industry development practices and collaboration workflows.Responsible for Ticket management module(Frontend development)",
@@ -182,35 +211,8 @@ export const projects: Project[] = [
     repo: "https://github.com/nabeeel6/E-COMMERCE-REACT-REDUX",
     category: "Frontend",
   },
-  {
-  title: "LinkedIn Auto-Posting Automation",
-  kicker: "AI & Workflow Automation",
-  desc: "An automated LinkedIn content publishing workflow built using n8n, integrating AI and LinkedIn to streamline content creation and publishing.",
-  tags: ["n8n", "AI Integration", "LinkedIn API", "Workflow Automation"],
-  features: [
-    "Automated content generation and publishing workflow",
-    "AI integration for content creation",
-    "Automated LinkedIn posting"
-  ],
-  challenge: "",
-  repo: "",
-  demo: "https://lnkd.in/p/g6fw9UFs",
-  category: "Full-Stack",
-},
-{
-  title: "Tech Updates Email Automation",
-  kicker: "n8n · Workflow Automation",
-  desc: "An automated workflow that collects technology-related updates and delivers them through My Gmail.",
-  tags: ["n8n", "Gmail", "RSS Feeds", "AI Integration"],
-  features: [
-    "Automated collection of technology updates",
-    "Workflow-based processing using n8n",
-    "Automated delivery of updates through Gmail"
-  ],
-  challenge: "",
-  repo: "",
-  category: "Full-Stack",
-},
+  
+
 ];
 
 export const experience = [
